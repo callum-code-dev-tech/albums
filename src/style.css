@@ -1,0 +1,15 @@
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  align-content: center;
+  padding-top: 50vh;
+  height: 15vh;
+}
+
+.left {
+  background-color: blue;
+}
+
+.right {
+  background-color: red;
+}
